@@ -1,0 +1,15 @@
+Dependency-to-constituency converter used by PS-CHILDES-BG
+
+Upstream: https://github.com/gifdog97/dep-to-const
+Fork: https://github.com/milamarcheva/dep-to-const
+Source commit: d5c1596a3fed756318b52712d46e490108f2110c
+Source branch: feature/structured-conversion
+The source commit was taken from the local fork checkout; it was not
+available through the public GitHub commit endpoint when packaged.
+
+Vendored file: src/converter.py
+SHA-256: 5dffd6b80fb4acfe27b69121ec692255f4cc50959b46db2cf3d0d8ec88656610
+
+This file is copied without modification from that commit. The fork adds
+structured constituency conversion and related conversion fixes.
+The upstream MIT license is preserved in LICENSE.

@@ -3,6 +3,9 @@ from pathlib import Path
 
 import pandas as pd
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
+
 # Keep keys to fields that should stay unchanged between files.
 # Do NOT include corrected Bulgarian columns in the key.
 MERGE_COLS = ["Name", "Age", "Participant", "Utterance", "UttLen"]
@@ -21,26 +24,17 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--full_csv",
-        default=(
-            "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/"
-            "LabLing_longitudinal_all_utterances.csv"
-        ),
+        default=str(DFS_DIR / "LabLing_longitudinal_with_manual.csv"),
         help="Path to full dataset CSV.",
     )
     parser.add_argument(
         "--corrected_csv",
-        default=(
-            "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/"
-            "LabLing_sample_stratified_corrected.csv"
-        ),
+        default=str(DFS_DIR / "LabLing_stratified_with_manual_with_ids.csv"),
         help="Path to corrected sample CSV.",
     )
     parser.add_argument(
         "--output_csv",
-        default=(
-            "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/"
-            "LabLing_longitudinal_with_manual.csv"
-        ),
+        default=str(DFS_DIR / "LabLing_longitudinal_with_manual.csv"),
         help="Path to merged output CSV.",
     )
     parser.add_argument(

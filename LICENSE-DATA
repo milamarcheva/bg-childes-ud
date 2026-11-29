@@ -1,0 +1,40 @@
+DATA LICENSING AND SOURCE TERMS
+
+The project's code dedication in LICENSE-CODE does not license the underlying
+third-party transcripts, books, or their text-bearing derivatives.
+
+CHILDES / LabLing
+
+UD-CHILDES-BG and PS-CHILDES-BG derive from the Bulgarian LabLing longitudinal
+transcripts contributed by Velka Popova and Dimitar Popov to CHILDES/TalkBank.
+Attribution and modifications are documented in NOTICE.md.
+
+TalkBank's Ground Rules state CC BY-NC-SA 4.0 as the default, except where
+otherwise indicated:
+https://talkbank.org/0share/rules.html
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+That licence permits noncommercial sharing and adaptation, with attribution,
+retention of source notices, identification of modifications, and ShareAlike.
+It does not require fresh permission for every adaptation within its scope.
+Earlier CC BY-NC-SA 3.0 source notices must be retained where applicable;
+section 4(b) of that licence permits adaptations under a later version with
+the same licence elements:
+https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode
+
+LabLing's archived contributor form records corpus-specific access restrictions.
+Whether later terms supersede them is not documented here. See NOTICE.md for
+the evidence. This file records source terms; it does not assert that public
+redistribution of all LabLing-derived text has been cleared, or override any
+valid source licence or separate permission already held by a recipient.
+
+Children's books and mixed experimental data
+
+Chitanka-sourced books and outputs containing their text are outside any
+repository-wide data licence. Individual authors, translators and other rights
+holders may retain rights. Availability on Chitanka does not itself establish
+permission to redistribute or relicense each work. These materials are not
+part of the core UD-CHILDES-BG or PS-CHILDES-BG corpus release.
+
+Source terms checked: 29 November 2026. This notice does not grant rights held
+by third parties or restrict uses that do not require their permission.

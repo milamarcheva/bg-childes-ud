@@ -15,12 +15,15 @@ import csv
 import tempfile
 from pathlib import Path
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
+
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Add IDs to all rows in a LabLing CSV.")
     p.add_argument(
         "--input_csv",
-        default="/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_longitudinal_with_manual.csv",
+        default=str(DFS_DIR / "LabLing_longitudinal_with_manual.csv"),
         help="Input CSV path.",
     )
     p.add_argument(

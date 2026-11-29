@@ -1,0 +1,10 @@
+sentence_index	sent_id	error_type	error_message
+52	UTT_007619	NonProjError	NonProjError()
+62	UTT_002419	NonProjError	NonProjError()
+71	UTT_006157	NonProjError	NonProjError()
+200	UTT_006596	NonProjError	NonProjError()
+219	UTT_001876	RootNonProjError	RootNonProjError()
+262	UTT_000611	NonProjError	NonProjError()
+274	UTT_000984	ValueError	Preterminal/analysis alignment ran out of analyses.
+339	UTT_000997	NonProjError	NonProjError()
+376	UTT_005006	ValueError	Preterminal/analysis alignment ran out of analyses.

@@ -6,3 +6,29 @@ __pycache__/
 .venv/
 
 .DS_Store
+
+# Local experimental data and generated conversions, outside the core release.
+/generated/
+/ps_childes_bg_cds_regenerated/
+/dfs/hmm_dfs/
+/dfs/io_dfs/
+
+# Book text and mixed text-bearing exports kept locally, not published.
+/conllufiles_sentences_lexicons/bg_childrensbooks_2nd3rdgrade_min2max24.conllu
+/conllufiles_sentences_lexicons/bg_childrensbooks_2nd3rdgrade_min2max24_morphtok.conllu
+/conllufiles_sentences_lexicons/bg_childrensbooks_2nd3rdgrade_min2max24_morphtok_sents.txt
+/conllufiles_sentences_lexicons/bg_lower_utterances.tsv
+/conllufiles_sentences_lexicons/bg_lower_utterances_shuffled.tsv
+/conllufiles_sentences_lexicons/bg_yields.txt
+/conllufiles_sentences_lexicons/bg_yields_morphtok.txt
+/dfs/bg_childrensbooks_2nd3rdgrade_min2max24.csv
+/runs_of_mature_grammars_bg/bg_flat_pos_merged_percentages__lex-ready_lexicon__pp-0p1__pl-0p1.stderr
+/runs_of_mature_grammars_bg/bg_flat_pos_merged_percentages_min2__lex-ready_lexicon__pp-0p1__pl-0p1.stderr
+/runs_of_mature_grammars_bg/bg_flat_pos_merged_percentages_min2__lex-ready_lexicon__pp-0p1__pl-0p1.unparseable_ids.tsv
+/runs_of_mature_grammars_bg/bg_flat_pos_merged_percentages_min3__lex-ready_lexicon__pp-0p1__pl-0p1.stderr
+/runs_of_mature_grammars_bg/bg_flat_pos_merged_percentages_min4__lex-ready_lexicon__pp-0p1__pl-0p1.stderr
+/runs_of_mature_grammars_bg/bg_flat_pos_merged_percentages_min5__lex-ready_lexicon__pp-0p1__pl-0p1.stderr
+/runs_of_mature_grammars_bg/bg_flat_pos_mv_percentages__lex-ready_lexicon__pp-0p1__pl-0p1.stderr
+/training_grammars/bg_stderr_allcds.txt
+/training_grammars/bg_stderr_allcds_min2.txt
+/training_grammars/bg_stderr_mv.txt

@@ -1,6 +1,11 @@
+from pathlib import Path
+
 import pandas as pd
 
-csv_path = "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/LabLing_longitudinal_all_utterances_with_berkeley.csv"
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
+
+csv_path = DFS_DIR / "LabLing_longitudinal_with_manual.csv"
 
 df = pd.read_csv(csv_path)
 
@@ -33,7 +38,7 @@ sample.drop(columns=existing, inplace=True)
 
 
 # Write
-out_path = "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/LabLing_sample.csv"
+out_path = DFS_DIR / "LabLing_sample.csv"
 sample.to_csv(out_path, index=False)
 
 print("Wrote:", out_path)

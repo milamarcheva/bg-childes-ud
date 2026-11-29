@@ -27,6 +27,8 @@ PUNCT_RE = re.compile(r"([.,;:!?])")
 QUOTE_RE = re.compile(r'["„“«»]')
 ATTACHED_PUNCT_RE = re.compile(r"([^\W\d_])[.,;:!?]|[.,;:!?]([^\W\d_])", flags=re.UNICODE)
 START_PUNCT_RE = re.compile(r"^[\s.,;:!?]+")
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
 
 
 def _safe_child_name(name: str) -> str:
@@ -45,7 +47,7 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument(
         "--input_csv",
-        default="/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_sample_stratified_corrected.csv",
+        default=str(DFS_DIR / "LabLing_stratified_with_manual_with_ids.csv"),
         help="Input CSV path.",
     )
     p.add_argument(

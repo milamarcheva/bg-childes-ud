@@ -1,0 +1,1581 @@
+# sent_id = UTT_008154
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = kuma lisa ?
+# text = Кума лиса ?
+1	Кума	кума	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	лиса	лиса	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	flat	_	_
+3	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008717
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = ajde pej de !
+# text = Айде пей де !
+1	Айде	хайде	INTJ	_	_	2	discourse	_	_
+2	пей	пея	VERB	_	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+3	де	де	INTJ	_	_	2	discourse	_	_
+4	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009951
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = na knizhkata ne se risuva !
+# text = На книжката не се рисува !
+1	На	на	ADP	_	_	2	case	_	_
+2	книжката	книжка	NOUN	_	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	не	не	PART	_	Polarity=Neg	5	advmod	_	_
+4	се	се	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	рисува	рисувам	VERB	_	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	!	!	PUNCT	_	_	5	punct	_	_
+
+# sent_id = UTT_009734
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = da ne gi li pribiram vytre ?
+# text = Да не ги ли прибирам вътре ?
+1	Да	да	AUX	Tx	_	5	aux	_	_
+2	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+3	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	_
+4	ли	ли	PART	Ti	_	5	discourse	_	_
+5	прибирам	прибирам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	вътре	вътре	ADV	Dl	Degree=Pos	5	advmod	_	_
+7	?	?	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = UTT_008595
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = oshte edin buxal .
+# text = Още един бухал .
+1	Още	още	ADV	_	Degree=Pos	2	advmod	_	_
+2	един	един	NUM	_	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	3	nummod	_	_
+3	бухал	бухал	NOUN	_	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	.	.	PUNCT	_	_	3	punct	_	_
+
+# sent_id = UTT_009398
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = vizh ima pandelka .
+# text = Виж има панделка .
+1	Виж	виждам-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+3	панделка	панделка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008487
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = ja gi prebroj kolko sa ?
+# text = Я ги преброй колко са ?
+1	Я	я	INTJ	I	_	3	discourse	_	_
+2	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obj	_	_
+3	преброй	преброя	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+4	колко	колко	ADV	Piq	NumType=Card|PronType=Int	3	xcomp	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+6	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008342
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = a lebeda e tuka ?
+# text = А лебеда е тука ?
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	лебеда	лебед	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	тука	там	ADV	Pdl	PronType=Dem	0	root	_	_
+5	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008015
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = a tova sa vyrzalkite .
+# text = А това са вързалките .
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	вързалките	вързалка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	0	root	_	_
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008829
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = a-u, ami sega !
+# text = А-у , ами сега !
+1	А-у	а-у	INTJ	I	_	0	root	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	ами	ами	PART	_	_	1	discourse	_	_
+4	сега	сега	ADV	Dt	Degree=Pos	3	fixed	_	_
+5	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009465
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = I oshte kyde ?
+# text = И още къде ?
+1	И	и	CCONJ	Cp	_	3	cc	_	_
+2	още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	къде	къде	ADV	Pil	PronType=Int	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008363
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = syrnichka, da mamo .
+# text = Сърничка , да мамо .
+1	Сърничка	сърничка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	да	да	PART	_	_	1	discourse	_	_
+4	мамо	мама	NOUN	_	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	1	vocative	_	_
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008211
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = kakvo ?
+# text = Какво ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010216
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = te shte si napravjat more .
+# text = Те ще си направят море .
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	направят	направя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	море	море	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+6	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009743
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = zagubi li go ?
+# text = Загуби ли го ?
+1	Загуби	загубя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
+4	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010192
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = xajde !
+# text = Хайде !
+1	Хайде	хайде	INTJ	I	_	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_007935
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = da dojde tuka maminka sijka ?
+# text = Да дойде тука маминка сийка ?
+1	Да	да	AUX	Tx	_	2	aux	_	_
+2	дойде	дойда	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	тука	там	ADV	Pdl	PronType=Dem	2	advmod	_	_
+4	маминка	маминка	NOUN	_	Definite=Ind|Gender=Fem|Number=Sing	2	nsubj	_	_
+5	сийка	сийка	PROPN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+6	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008745
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = I shvarc j slozhi !
+# text = И шварц й сложи !
+1	И	и	CCONJ	Cp	_	4	cc	_	_
+2	шварц	шварц	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	й	неин	PRON	Ppetds3f	Case=Dat|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	iobj	_	_
+4	сложи	сложа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009116
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = na kasetofona ?
+# text = На касетофона ?
+1	На	на	ADP	R	_	2	case	_	_
+2	касетофона	касетофон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008200
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = gybki .
+# text = Гъбки .
+1	Гъбки	гъбка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_007952
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = kazhi mu chao !
+# text = Кажи му чао !
+1	Кажи	кажа	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	iobj	_	_
+3	чао	чао	INTJ	_	Definite=Ind|Gender=Masc|Number=Sing	1	obj	_	_
+4	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010333
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = zashto ?
+# text = Защо ?
+1	Защо	защо	PRON	Pic	PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010176
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = ne, mamo, ne mozhax da ja namerja .
+# text = Не , мамо , не можах да я намеря .
+1	Не	не	PART	Tn	Polarity=Neg	6	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	мамо	мама	NOUN	I	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	6	vocative	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	можах	мога	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	намеря	намеря-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+10	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = UTT_008250
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = shte se skysa knizhkata !
+# text = Ще се скъса книжката !
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	скъса	скъсам-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	книжката	книжка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obj	_	_
+5	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009333
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = zhabok ?
+# text = Жабок ?
+1	Жабок	жабок	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_007868
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = kakvo pravi nebeto ?
+# text = Какво прави небето ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	2	obj	_	_
+2	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	небето	небе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008077
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = a mila shi pisha li mila ?
+# text = А мила ши пиша ли мила ?
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	мила	мила	PROPN	_	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	ши	ще	AUX	_	_	4	aux	_	_
+4	пиша	пишам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	ли	ли	PART	Ti	_	4	discourse	_	_
+6	мила	мила	PROPN	_	Definite=Ind|Gender=Fem|Number=Sing	4	discourse	_	_
+7	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008483
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = napravilo bela i se umorilo i legnalo da nanka .
+# text = Направило бела и се уморило и легнало да нанка .
+1	Направило	направя	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	бела	беля	NOUN	Afsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	уморило	уморя-(се)	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	легнало	легна	VERB	Vpiicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	нанка	нанкам	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008620
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = rak .
+# text = Рак .
+1	Рак	рак	NOUN	_	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009872
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = I oshte ?
+# text = И още ?
+1	И	и	CCONJ	Cp	_	2	cc	_	_
+2	още	още	ADV	Dq	Degree=Pos	0	root	_	_
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008806
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = kakvo ?
+# text = Какво ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009032
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = xajde da risuvame !
+# text = Хайде да рисуваме !
+1	Хайде	хайде	INTJ	Te	_	3	discourse	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	рисуваме	рисувам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008973
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = pinokio, da .
+# text = Пинокио , да .
+1	Пинокио	пинокио	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	да	да	PART	Ta	_	1	discourse	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008804
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = tochno taka !
+# text = Точно така !
+1	Точно	точно	ADV	Dd	Degree=Pos	2	advmod	_	_
+2	така	така	ADV	Pdm	PronType=Dem	0	root	_	_
+3	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008103
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = +, pishala si na gashtite !
+# text = Пишала си на гащите !
+1	Пишала	пишам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	си	съм	AUX	_	Number=Sing|Person=2	1	aux	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	гащите	гащи	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	obl	_	_
+5	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009276
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = kyde e lelja svetla ?
+# text = Къде е леля светла ?
+1	Къде	къде	ADV	Pil	PronType=Int	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	леля	леля	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	_
+4	светла	светла	PROPN	_	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	nmod	_	_
+5	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008028
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = kazhi mu leka nosht !
+# text = Кажи му лека нощ !
+1	Кажи	кажа	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	iobj	_	_
+3	лека	лек	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	нощ	нощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+5	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008462
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = ja ela da mi razkazhesh !
+# text = Я ела да ми разкажеш !
+1	Я	я	INTJ	I	_	2	discourse	_	_
+2	ела	дойда	VERB	Vpiiz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	5	iobj	_	_
+5	разкажеш	разкажа	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+6	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008049
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = igraesh li si, mamo ?
+# text = Играеш ли си , мамо ?
+1	Играеш	играя	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	си	си	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	1	expl	_	_
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	мамо	мама	NOUN	_	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	1	vocative	_	_
+6	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008698
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = xajde da ja peem zaedno !
+# text = Хайде да я пеем заедно !
+1	Хайде	хайде	INTJ	_	_	4	discourse	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	пеем	пея	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	заедно	заедно	ADV	Dm	Degree=Pos	4	advmod	_	_
+6	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009890
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = s kakvo pishat decata ?
+# text = С какво пишат децата ?
+1	С	с	ADP	R	_	2	case	_	_
+2	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	3	obl	_	_
+3	пишат	пиша	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	nsubj	_	_
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008636
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = ja da ni izpeesh edna pesnichka sega !
+# text = Я да ни изпееш една песничка сега !
+1	Я	я	PART	Te	_	4	discourse	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	4	iobj	_	_
+4	изпееш	изпея	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	6	det	_	_
+6	песничка	песничка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+7	сега	сега	ADV	Dt	Degree=Pos	4	advmod	_	_
+8	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009181
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = da, vyzheta .
+# text = Да , въжета .
+1	Да	да	PART	Ta	_	3	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	въжета	въже	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008073
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = kyde e mishutka ?
+# text = Къде е мишутка ?
+1	Къде	къде	ADV	Pil	PronType=Int	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	мишутка	мишутка	PROPN	_	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	_
+4	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008205
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = tozi koj e ?
+# text = Този кой е ?
+1	Този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009698
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = kazhi +/.
+# text = Кажи .
+1	Кажи	кажа	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008219
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = kak lapa ?
+# text = Как лапа ?
+1	Как	как	ADV	Pim	_	2	advmod	_	_
+2	лапа	лапам	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009862
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = Tova sa bukvichki .
+# text = Това са буквички .
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	буквички	буквичка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008997
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = vdigni si koljanoto ot zemjata !
+# text = Вдигни си коляното от земята !
+1	Вдигни	вдигна-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	си	свой	PRON	Ppxtd	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	3	det	_	_
+3	коляното	коляно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	obj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	_
+6	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008535
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = kylvacha .
+# text = Кълвача .
+1	Кълвача	кълвач	NOUN	Ncfsi	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010116
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = da jadesh ?
+# text = Да ядеш ?
+1	Да	да	AUX	Tx	_	2	aux	_	_
+2	ядеш	яда	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008339
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = Tam konche .
+# text = Там конче .
+1	Там	там	ADV	Pdl	PronType=Dem	2	advmod	_	_
+2	конче	конча	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+3	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008267
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = petljo ?
+# text = Петльо ?
+1	Петльо	петльо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009055
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = iskash li tam na vyzglavnicata da otidem da risuvame ?
+# text = Искаш ли там на възглавницата да отидем да рисуваме ?
+1	Искаш	искам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	там	там	ADV	Pdl	PronType=Dem	1	advmod	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	възглавницата	възглавница	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obl	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	отидем	отида	VERB	Vppif-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	рисуваме	рисувам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+10	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009429
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = kakvo im davash be ?
+# text = Какво им даваш бе ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	3	obj	_	_
+2	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	3	iobj	_	_
+3	даваш	давам-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	бе	бе	INTJ	Te	_	3	discourse	_	_
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008958
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = ne, mamo, nosorog .
+# text = Не , мамо , носорог .
+1	Не	не	PART	Tn	Polarity=Neg	5	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	мамо	мама	NOUN	Vpitz--2s	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	5	vocative	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	носорог	носорог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = UTT_008051
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = dobre .
+# text = Добре .
+1	Добре	добре	ADV	Dm	Degree=Pos	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009901
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = a tova pomnish li kakvo beshe ?
+# text = А това помниш ли какво беше ?
+1	А	а	CCONJ	Cp	_	3	cc	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+3	помниш	помня	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	ли	ли	PART	Ti	_	3	discourse	_	_
+5	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	3	ccomp	_	_
+6	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	cop	_	_
+7	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009063
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = edno kakvo ?
+# text = Едно какво ?
+1	Едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	2	det	_	_
+2	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008238
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = ++ kakvo da si pokazhe ?
+# text = Какво да си покаже ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	4	obj	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	покаже	покажа-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009215
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = kakvo ne davash ?
+# text = Какво не даваш ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	3	obj	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	даваш	давам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_010040
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = xajde cheti ti veche beshe pochnala da chetesh !
+# text = Хайде чети ти вече беше почнала да четеш !
+1	Хайде	хайде	INTJ	_	_	2	discourse	_	_
+2	чети	чета	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+3	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	6	nsubj	_	_
+4	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+5	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	aux	_	_
+6	почнала	почна	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	четеш	чета	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008225
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = ja izpej za pchelichkata !
+# text = Я изпей за пчеличката !
+1	Я	я	INTJ	I	_	2	discourse	_	_
+2	изпей	изпея	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	пчеличката	пчеличка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	_
+5	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008295
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = eto tuka !
+# text = Ето тука !
+1	Ето	ето	PART	Tv	_	0	root	_	_
+2	тука	там	ADV	Pdl	PronType=Dem	1	advmod	_	_
+3	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009484
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = koe ?
+# text = Кое ?
+1	Кое	кой	PRON	Pie-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009905
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = s misho, razbira se, na mama na rabotata na dyskata .
+# text = С мишо , разбира се , на мама на работата на дъската .
+1	С	с	ADP	R	_	2	case	_	_
+2	мишо	мишо	PROPN	_	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	разбира	разбирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	мама	мама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	работата	работа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	дъската	дъска	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+13	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009134
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = da ti donesa li slushalkata ?
+# text = Да ти донеса ли слушалката ?
+1	Да	да	AUX	Tx	_	3	aux	_	_
+2	ти	аз	PRON	Ppetds2	Case=Dat|Number=Sing|Person=2|PronType=Prs	3	iobj	_	_
+3	донеса	донеса	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	ли	ли	PART	Ti	_	3	discourse	_	_
+5	слушалката	слушалка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obj	_	_
+6	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009954
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = kakvo ?
+# text = Какво ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009857
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = na kaka aleksandra knizhkata .
+# text = На кака александра книжката .
+1	На	на	ADP	R	_	2	case	_	_
+2	кака	кака	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+3	александра	александра	PROPN	_	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+4	книжката	книжка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	0	root	_	_
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008386
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = chantichka li iskash ?
+# text = Чантичка ли искаш ?
+1	Чантичка	чантичка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	искаш	искам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009029
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = dobre .
+# text = Добре .
+1	Добре	добре	ADV	Dm	Degree=Pos	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_007943
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = eto go radioto .
+# text = Ето го радиото .
+1	Ето	ето	PART	Tv	_	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	expl	_	_
+3	радиото	радио	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	obj	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_007924
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = xajde +"/.
+# text = Хайде .
+1	Хайде	хайде	INTJ	I	_	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008581
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = da .
+# text = Да .
+1	Да	да	PART	Ta	_	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009449
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = po koremcheto .
+# text = По коремчето .
+1	По	по	ADP	R	_	2	case	_	_
+2	коремчето	коремче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	0	root	_	_
+3	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_007959
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = radioto sy umorilo .
+# text = Радиото съ уморило .
+1	Радиото	радио	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	съ	се	PRON	_	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	уморило	уморя-(се)	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009714
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = koj e na rabota ?
+# text = Кой е на работа ?
+1	Кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008611
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = Ima li zmija ?
+# text = Има ли змия ?
+1	Има	имам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	змия	змия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+4	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008985
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = na piano li ti prilicha jabylkata ?
+# text = На пиано ли ти прилича ябълката ?
+1	На	на	ADP	R	_	2	case	_	_
+2	пиано	пиано	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+3	ли	ли	PART	Ti	_	2	discourse	_	_
+4	ти	аз	PRON	Ppetds2	Case=Dat|Number=Sing|Person=2|PronType=Prs	5	iobj	_	_
+5	прилича	приличам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	ябълката	ябълка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+7	?	?	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = UTT_008890
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = ne, njama da go lapash !
+# text = Не , няма да го лапаш !
+1	Не	не	PART	Tn	Polarity=Neg	3	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	лапаш	лапам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+7	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009489
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = az ja preslushax, nishto j njama !
+# text = Аз я преслушах , нищо й няма !
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	преслушах	преслушам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	нищо	никой	PRON	Pne-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Neg	7	obj	_	_
+6	й	аз	PRON	Ppetds3f	Case=Dat|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	iobj	_	_
+7	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+8	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008576
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = spored men lelja svetla !
+# text = Според мен леля светла !
+1	Според	според	ADP	R	_	2	case	_	_
+2	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	3	nmod	_	_
+3	леля	леля	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+4	светла	светла	PROPN	_	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+5	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_010126
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = Sega e tymno .
+# text = Сега е тъмно .
+1	Сега	сега	ADV	Dt	Degree=Pos	3	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	тъмно	тъмен	ADV	Dm	Degree=Pos	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009916
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = Tam njamashe nikoj, be mamo ?
+# text = Там нямаше никой , бе мамо ?
+1	Там	там	ADV	Pdl	PronType=Dem	2	advmod	_	_
+2	нямаше	нямам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	2	obj	_	_
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	бе	бе	INTJ	_	_	3	discourse	_	_
+6	мамо	мама	NOUN	Ncnsi	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	2	vocative	_	_
+7	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_008390
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = kyde shte otivash s chanta ?
+# text = Къде ще отиваш с чанта ?
+1	Къде	къде	ADV	Pil	PronType=Int	3	advmod	_	_
+2	ще	ще	AUX	Tx	_	3	aux	_	_
+3	отиваш	отивам	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	чанта	чанта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+6	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008605
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = tazi e na mama .
+# text = Тази е на мама .
+1	Тази	този	PRON	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	мама	мама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009044
+# child_age = 2;02.27
+# participant_role = SIA
+# original_utterance = kakvo ?
+# text = Какво ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010207
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = slozhila kakvo, mamo, na glavichkata ?
+# text = Сложила какво , мамо , на главичката ?
+1	Сложила	сложа-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	1	obj	_	_
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	мамо	мама	NOUN	_	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	1	vocative	_	_
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	главичката	главичка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	_
+8	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009119
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = Tova kakvo e ?
+# text = Това какво е ?
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009525
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = Tova kak se kazvashe +//.
+# text = Това как се казваше .
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+2	как	как	ADV	Pim	PronType=Int	4	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	казваше	казвам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009328
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = zaeto li e tuka ?
+# text = Заето ли е тука ?
+1	Заето	зает	ADJ	_	_	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+4	тука	там	ADV	Pdl	PronType=Dem	1	advmod	_	_
+5	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008248
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = Mila tuka ne mozhe !
+# text = Мила тука не може !
+1	Мила	мил	PROPN	Npfsi	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	4	vocative	_	_
+2	тука	там	ADV	Pdl	PronType=Dem	4	advmod	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	може	мога	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009369
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = tuka ima pypki zhabata .
+# text = Тука има пъпки жабата .
+1	Тука	там	ADV	Pdl	PronType=Dem	2	advmod	_	_
+2	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	пъпки	пъпка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	_
+4	жабата	жаба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+5	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_010029
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = ne e schupeno, mamo, zagubeno e njakyde i ne moga da go namerja kyde e slozheno .
+# text = Не е счупено , мамо , загубено е някъде и не мога да го намеря къде е сложено .
+1	Не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	счупено	счупя	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	мамо	мама	NOUN	_	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	3	vocative	_	_
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	загубено	загубя	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	3	conj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+9	някъде	някъде	ADV	Pfl	PronType=Ind	7	advmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+12	мога	мога	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+13	да	да	AUX	Tx	_	15	aux	_	_
+14	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obj	_	_
+15	намеря	намирам	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	xcomp	_	_
+16	къде	къде	ADV	Pil	PronType=Int	18	advmod	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	aux:pass	_	_
+18	сложено	сложа	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	15	ccomp	_	_
+19	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008783
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = davaj zhyltoto meche sega tuka !
+# text = Давай жълтото мече сега тука !
+1	Давай	давам	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	жълтото	жълт	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	мече	мече	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obj	_	_
+4	сега	сега	ADV	Dt	Degree=Pos	1	advmod	_	_
+5	тука	там	ADV	Pdl	PronType=Dem	1	advmod	_	_
+6	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009488
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = ti ja preslushaj sega !
+# text = Ти я преслушай сега !
+1	Ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
+2	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	преслушай	преслуша	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+4	сега	сега	ADV	Dt	Degree=Pos	3	advmod	_	_
+5	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_010005
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = iskash oshte edna kaka li ?
+# text = Искаш още една кака ли ?
+1	Искаш	искам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	една	един	NUM	_	Gender=Fem|Number=Sing	4	nummod	_	_
+4	кака	кака	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+5	ли	ли	PART	Ti	_	1	discourse	_	_
+6	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009291
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = eto ti teftera !
+# text = Ето ти тефтера !
+1	Ето	ето	PART	Tv	_	0	root	_	_
+2	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	1	iobj	_	_
+3	тефтера	тефтера	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	obj	_	_
+4	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009678
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = prysten se kazva .
+# text = Пръстен се казва .
+1	Пръстен	пръстен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	казва	казвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009577
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = kakvo ?
+# text = Какво ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009586
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = Sega shte mu izpravim antenkata .
+# text = Сега ще му изправим антенката .
+1	Сега	сега	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	iobj	_	_
+4	изправим	изправя	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	антенката	антенка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obj	_	_
+6	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009140
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = a tova kakvo beshe ?
+# text = А това какво беше ?
+1	А	а	CCONJ	Cp	_	3	cc	_	_
+2	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+3	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+4	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	cop	_	_
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_010008
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = kakvo e tova, be mamo ?
+# text = Какво е това , бе мамо ?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	nsubj	_	_
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	бе	бе	INTJ	_	_	1	discourse	_	_
+6	мамо	мама	NOUN	Ncnsi	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	1	vocative	_	_
+7	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009366
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = kak she [: shte] e kalinka be !
+# text = Как ще е калинка бе !
+1	Как	как	ADV	Pim	PronType=Int	4	advmod	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	калинка	калинка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	бе	бе	INTJ	_	_	4	discourse	_	_
+6	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009605
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = oshte malko ostana .
+# text = Още малко остана .
+1	Още	още	ADV	Dq	Degree=Pos	2	advmod	_	_
+2	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	остана	оставам	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008282
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = mama kotka .
+# text = Мама котка .
+1	Мама	мама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	котка	котка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010147
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = Ami, njama .
+# text = Ами , няма .
+1	Ами	ами	PART	Te	_	3	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009233
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = da ja razgledam ?
+# text = Да я разгледам ?
+1	Да	да	AUX	Tx	_	3	aux	_	_
+2	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	разгледам	разгледам	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009745
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = njama go !
+# text = Няма го !
+1	Няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
+3	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008871
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = xajde stiga tolkova !
+# text = Хайде стига толкова !
+1	Хайде	хайде	INTJ	I	_	2	discourse	_	_
+2	стига	стига	PART	Tv	_	0	root	_	_
+3	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	2	advmod	_	_
+4	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009620
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = ja tuka da vidim ranichkite deto sa .
+# text = Я тука да видим раничките дето са .
+1	Я	я	INTJ	I	_	4	discourse	_	_
+2	тука	там	ADV	Pdl	PronType=Dem	4	advmod	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	видим	видя	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	раничките	раничка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	obj	_	_
+6	дето	който	PRON	Pre--s	Number=Sing|PronType=Rel	5	acl	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009697
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = shte go donesa samo da ni e toplichko, kato gledame televizija .
+# text = Ще го донеса само да ни е топличко , като гледаме телевизия .
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	донеса	донасям	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	само	само	ADV	Dd	Degree=Pos	8	advmod	_	_
+5	да	да	AUX	Tx	_	8	aux	_	_
+6	ни	аз	PRON	Ppetdp1	Case=Acc|Number=Plur|Person=1|PronType=Prs	8	iobj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	топличко	топличък	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	ccomp	_	_
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	като	като	SCONJ	Cs	_	11	mark	_	_
+11	гледаме	гледам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+12	телевизия	телевизия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obj	_	_
+13	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008461
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = Ela sedni, ela sedni u mama !
+# text = Ела седни , ела седни у мама !
+1	Ела	дойда	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	седни	седна	VERB	Vppiz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	1	advcl	_	_
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	ела	дойда	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	1	conj	_	_
+5	седни	седна	VERB	Vppiz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	4	advcl	_	_
+6	у	у	ADP	R	_	7	case	_	_
+7	мама	мама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+8	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009742
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = kyde go slozhi ?
+# text = Къде го сложи ?
+1	Къде	къде	ADV	Pil	PronType=Int	3	advmod	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	сложи	слагам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_007875
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = gyrmi li nebeto ?
+# text = Гърми ли небето ?
+1	Гърми	гърмя	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	небето	небе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nsubj	_	_
+4	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_010293
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = Lisa ne e izgorjala, mamo .
+# text = Лиса не е изгоряла , мамо .
+1	Лиса	лиса	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	изгоряла	изгоря	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	мамо	мама	NOUN	_	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	4	vocative	_	_
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008976
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = elen !
+# text = Елен !
+1	Елен	елен	NOUN	_	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008449
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = shapka .
+# text = Шапка .
+1	Шапка	шапка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008550
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = zhiraf .
+# text = Жираф .
+1	Жираф	жираф	NOUN	_	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009258
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = njama da go pipash !
+# text = Няма да го пипаш !
+1	Няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	пипаш	пипам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009402
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = a miki maus kyde e ?
+# text = А мики маус къде е ?
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	мики	мика	PROPN	_	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	маус	маус	PROPN	_	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	къде	къде	ADV	Pil	PronType=Int	0	root	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+6	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_009970
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = ne, nedej .
+# text = Не , недей .
+1	Не	не	PART	Tn	Polarity=Neg	3	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	недей	недей	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008779
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = daj go da go priberem tuka !
+# text = Дай го да го приберем тука !
+1	Дай	дам-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	приберем	прибера-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	xcomp	_	_
+6	тука	там	ADV	Pdl	PronType=Dem	5	advmod	_	_
+7	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009855
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = iskash li da razglezhdame na lelja velka knizhkata ?
+# text = Искаш ли да разглеждаме на леля велка книжката ?
+1	Искаш	искам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	разглеждаме	разглеждам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	леля	леля	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+7	велка	велка	PROPN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+8	книжката	книжка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obj	_	_
+9	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_007901
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = mama sega she go pribere tova .
+# text = Мама сега ше го прибере това .
+1	Мама	мама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	сега	сега	ADV	Dt	Degree=Pos	5	advmod	_	_
+3	ше	ще	AUX	_	_	5	aux	_	_
+4	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl	_	_
+5	прибере	прибирам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obj	_	_
+7	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = UTT_009420
+# child_age = 2;03.00
+# participant_role = IRE
+# original_utterance = kyde go vzima ?
+# text = Къде го взима ?
+1	Къде	къде	ADV	Pil	PronType=Int	3	advmod	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	взима	взимам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008547
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = ne znaja ?
+# text = Не зная ?
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	зная	знам	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009093
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = ajde, che maminka otiva pri djado gore !
+# text = Айде , че маминка отива при дядо горе !
+1	Айде	хайде	INTJ	Tm	_	5	discourse	_	_
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	че	че	SCONJ	Cs	_	5	mark	_	_
+4	маминка	маминка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	отива	отивам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	при	при	ADP	R	_	7	case	_	_
+7	дядо	дядо	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+8	горе	горе	ADV	Dl	Degree=Pos	5	advmod	_	_
+9	!	!	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = UTT_007919
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = xajde vtorija kuplet +"/.
+# text = Хайде втория куплет .
+1	Хайде	хайде	INTJ	_	_	3	discourse	_	_
+2	втория	втори	ADJ	Momsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+3	куплет	куплет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008936
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = Ela !
+# text = Ела !
+1	Ела	дойда	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009950
+# child_age = 2;04.05
+# participant_role = IRE
+# original_utterance = ne davam !
+# text = Не давам !
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	давам	давам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = UTT_009470
+# child_age = 2;03.01
+# participant_role = IRE
+# original_utterance = I oshte kyde ?
+# text = И още къде ?
+1	И	и	CCONJ	Cp	_	3	cc	_	_
+2	още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	къде	къде	ADV	Pil	PronType=Int	0	root	_	_
+4	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008084
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = ajde za kalinka !
+# text = Айде за калинка !
+1	Айде	хайде	INTJ	Tm	_	3	discourse	_	_
+2	за	за	ADP	R	_	3	case	_	_
+3	калинка	калинка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+4	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008367
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = +, a tova kakvo beshe ?
+# text = А това какво беше ?
+1	А	а	CCONJ	Cp	_	3	cc	_	_
+2	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+3	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+4	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	cop	_	_
+5	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_009814
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = az shte ti oblicham neshto drugo !
+# text = Аз ще ти обличам нещо друго !
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	ти	аз	PRON	Ppetds2	Case=Dat|Number=Sing|Person=2|PronType=Prs	4	iobj	_	_
+4	обличам	обличам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	4	obj	_	_
+6	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+7	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = UTT_008532
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = koj e ?
+# text = Кой е ?
+1	Кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009573
+# child_age = 2;03.06
+# participant_role = IRE
+# original_utterance = taka ne mozhesh !
+# text = Така не можеш !
+1	Така	така	ADV	Pdm	PronType=Dem	3	advmod	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	можеш	мога	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008757
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = chakaj !
+# text = Чакай !
+1	Чакай	чакам	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009727
+# child_age = 2;03.12
+# participant_role = IRE
+# original_utterance = na kogo mu se spi be !
+# text = На кого му се спи бе !
+1	На	на	ADP	R	_	2	case	_	_
+2	кого	кой	PRON	Pie-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Int	5	iobj	_	_
+3	му	мой	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	спи	спя	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	бе	бе	INTJ	_	_	5	discourse	_	_
+7	!	!	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = UTT_010322
+# child_age = 2;04.11
+# participant_role = IRE
+# original_utterance = zashto go boli mecho kracheto, be mamo ?
+# text = Защо го боли мечо крачето , бе мамо ?
+1	Защо	защо	PRON	Pic	PronType=Int	3	advmod	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl	_	_
+3	боли	боля	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	мечо	мече	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+5	крачето	краче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	бе	бе	INTJ	_	_	3	discourse	_	_
+8	мамо	мама	NOUN	Ncnsi	Case=Voc|Definite=Ind|Gender=Fem|Number=Sing	3	discourse	_	_
+9	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = UTT_008950
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = ja-a !
+# text = Я-а !
+1	Я-а	я-а	INTJ	I	_	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_009167
+# child_age = 2;02.27
+# participant_role = IRE
+# original_utterance = za ljastovichkata sled malko shte ima .
+# text = За лястовичката след малко ще има .
+1	За	за	ADP	R	_	2	case	_	_
+2	лястовичката	лястовичка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obl	_	_
+3	след	след	ADP	R	_	6	obl	_	_
+4	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+5	ще	ще	AUX	Tx	_	6	aux	_	_
+6	има	имам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = UTT_008787
+# child_age = 2;01.13
+# participant_role = IRE
+# original_utterance = vizh, vizh, vizh !
+# text = Виж , виж , виж !
+1	Виж	виждам-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	виж	виждам-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	1	conj	_	_
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	виж	виждам-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	1	conj	_	_
+6	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008027
+# child_age = 2;01.09
+# participant_role = IRE
+# original_utterance = izlizaj ottuka !
+# text = Излизай оттука !
+1	Излизай	излизам	VERB	Vpptz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	оттука	оттук	ADV	Pdl	PronType=Dem	1	advmod	_	_
+3	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008147
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = a ?
+# text = А ?
+1	А	а	PART	Te	_	0	root	_	_
+2	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = UTT_008186
+# child_age = 2;01.12
+# participant_role = IRE
+# original_utterance = topka !
+# text = Топка !
+1	Топка	топка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	!	!	PUNCT	punct	_	1	punct	_	_
+

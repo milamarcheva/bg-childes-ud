@@ -1,8 +1,13 @@
+from pathlib import Path
+
 import pandas as pd
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
+
 # Paths
-csv_path = "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_longitudinal_with_manual.csv"
-out_path = "/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_sample_stratified.csv"
+csv_path = DFS_DIR / "LabLing_longitudinal_with_manual.csv"
+out_path = DFS_DIR / "LabLing_sample_stratified.csv"
 
 # Load
 df = pd.read_csv(csv_path)

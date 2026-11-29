@@ -1,0 +1,323 @@
+{
+  "validation": "passed",
+  "scope": "release counts, IDs, metadata, exclusions, bracketed trees and token alignment",
+  "ud_sentences": 4336,
+  "metadata_rows": 4338,
+  "metadata_only_ids": [
+    "UTT_020174",
+    "UTT_024525"
+  ],
+  "ps_trees": 2434,
+  "ps_skipped_sentences": 47,
+  "ps_skipped_error_types": {
+    "NonProjError": 29,
+    "RootNonProjError": 15,
+    "ValueError": 3
+  },
+  "ps_source_surface_changes": [
+    {
+      "document": "ALE_cds",
+      "sent_id": "UTT_007480",
+      "ud_text": "Зюмбюл .",
+      "ps_source_text": "Зйумбйул .",
+      "ud_forms": [
+        "Зюмбюл",
+        "."
+      ],
+      "ps_source_forms": [
+        "Зйумбйул",
+        "."
+      ]
+    },
+    {
+      "document": "ALE_cds",
+      "sent_id": "UTT_002040",
+      "ud_text": "Ела тук , влак юнак при саше !",
+      "ps_source_text": "Ела тук , влак йунак при саше !",
+      "ud_forms": [
+        "Ела",
+        "тук",
+        ",",
+        "влак",
+        "юнак",
+        "при",
+        "саше",
+        "!"
+      ],
+      "ps_source_forms": [
+        "Ела",
+        "тук",
+        ",",
+        "влак",
+        "йунак",
+        "при",
+        "саше",
+        "!"
+      ]
+    },
+    {
+      "document": "SIM_cds",
+      "sent_id": "UTT_030272",
+      "ud_text": "Симончи , аз ще си играя на твоя компютър , ако ти продължаваш да цъкаш на моя .",
+      "ps_source_text": "Симончи , аз ще си играя на твоя компйутър , ако ти продължаваш да цъкаш на моя .",
+      "ud_forms": [
+        "Симончи",
+        ",",
+        "аз",
+        "ще",
+        "си",
+        "играя",
+        "на",
+        "твоя",
+        "компютър",
+        ",",
+        "ако",
+        "ти",
+        "продължаваш",
+        "да",
+        "цъкаш",
+        "на",
+        "моя",
+        "."
+      ],
+      "ps_source_forms": [
+        "Симончи",
+        ",",
+        "аз",
+        "ще",
+        "си",
+        "играя",
+        "на",
+        "твоя",
+        "компйутър",
+        ",",
+        "ако",
+        "ти",
+        "продължаваш",
+        "да",
+        "цъкаш",
+        "на",
+        "моя",
+        "."
+      ]
+    },
+    {
+      "document": "SIM_cds",
+      "sent_id": "UTT_030266",
+      "ud_text": "Мами , хайде да си играеш на твоя компютър .",
+      "ps_source_text": "Мами , хайде да си играеш на твоя компйутър .",
+      "ud_forms": [
+        "Мами",
+        ",",
+        "хайде",
+        "да",
+        "си",
+        "играеш",
+        "на",
+        "твоя",
+        "компютър",
+        "."
+      ],
+      "ps_source_forms": [
+        "Мами",
+        ",",
+        "хайде",
+        "да",
+        "си",
+        "играеш",
+        "на",
+        "твоя",
+        "компйутър",
+        "."
+      ]
+    },
+    {
+      "document": "SIM_cds",
+      "sent_id": "UTT_030268",
+      "ud_text": "Нали всяка щеше да си пипа на нейния компютър ?",
+      "ps_source_text": "Нали всяка щеше да си пипа на нейния компйутър ?",
+      "ud_forms": [
+        "Нали",
+        "всяка",
+        "щеше",
+        "да",
+        "си",
+        "пипа",
+        "на",
+        "нейния",
+        "компютър",
+        "?"
+      ],
+      "ps_source_forms": [
+        "Нали",
+        "всяка",
+        "щеше",
+        "да",
+        "си",
+        "пипа",
+        "на",
+        "нейния",
+        "компйутър",
+        "?"
+      ]
+    }
+  ],
+  "ps_documents": {
+    "ALE_cds": {
+      "source_sentences": 430,
+      "trees": 421,
+      "morpheme_tokens": 1854,
+      "skipped_sentences": 9
+    },
+    "BOG_cds": {
+      "source_sentences": 148,
+      "trees": 146,
+      "morpheme_tokens": 629,
+      "skipped_sentences": 2
+    },
+    "ELI_cds": {
+      "source_sentences": 706,
+      "trees": 693,
+      "morpheme_tokens": 2710,
+      "skipped_sentences": 13
+    },
+    "SIM_cds": {
+      "source_sentences": 805,
+      "trees": 784,
+      "morpheme_tokens": 3681,
+      "skipped_sentences": 21
+    },
+    "TEF_cds": {
+      "source_sentences": 392,
+      "trees": 390,
+      "morpheme_tokens": 1886,
+      "skipped_sentences": 2
+    }
+  },
+  "files": {
+    "PS-CHILDES-BG/ALE_cds.conllu": {
+      "bytes": 205108,
+      "sha256": "8b1f76d5343cd95f98c9df00fa1eaebb8e290ffb12dfc2387e2965ad0d24e453"
+    },
+    "PS-CHILDES-BG/ALE_cds.skipped.tsv": {
+      "bytes": 510,
+      "sha256": "38dff652033cc8c7129eefa84e92a73b6562effdd4dfc7f20b8fb5b9bf17e58d"
+    },
+    "PS-CHILDES-BG/ALE_cds.tokens": {
+      "bytes": 13794,
+      "sha256": "5eefaecd8564494e0c65d01a426d5bd43757524ca97a84b37c887f1314734542"
+    },
+    "PS-CHILDES-BG/ALE_cds.txt": {
+      "bytes": 45033,
+      "sha256": "b1fd422c628b4624ce57fb3b196cd82dc68c4e880427bbf9279126a685a31ce2"
+    },
+    "PS-CHILDES-BG/BOG_cds.conllu": {
+      "bytes": 70243,
+      "sha256": "2d66ca2aba383bdd4cd92e5e7f489869f514166482343eeb6ef6e06be3fb0ccf"
+    },
+    "PS-CHILDES-BG/BOG_cds.skipped.tsv": {
+      "bytes": 133,
+      "sha256": "898b7bcc746fd9dfda96354e60c140b10fd8be4fd5454754667bb6644980dfd7"
+    },
+    "PS-CHILDES-BG/BOG_cds.tokens": {
+      "bytes": 4789,
+      "sha256": "1a75fcfc2efa7ac44687af2cd9086fb2212c0b07596d049d99c0b007a9d8ed76"
+    },
+    "PS-CHILDES-BG/BOG_cds.txt": {
+      "bytes": 15353,
+      "sha256": "59171fb34869c01b73c3f0f6719050602bd69e3070eab5354ed6db87e25eebf7"
+    },
+    "PS-CHILDES-BG/ELI_cds.conllu": {
+      "bytes": 319322,
+      "sha256": "c1090a45336a555f34f8b5b371370182ea90aee9a335d9e7925bdfd619a435a8"
+    },
+    "PS-CHILDES-BG/ELI_cds.skipped.tsv": {
+      "bytes": 653,
+      "sha256": "56c14c756e572338195a66ea644acdc382f491c58fa3c6c6c998f2e80238d83b"
+    },
+    "PS-CHILDES-BG/ELI_cds.tokens": {
+      "bytes": 20480,
+      "sha256": "6708c71dea5b62fb491b63317e59703816dddacb32a29a650417d5f0607e4c45"
+    },
+    "PS-CHILDES-BG/ELI_cds.txt": {
+      "bytes": 65800,
+      "sha256": "eabfbf0523e6f95e707a8a1e8e4d24254bfe340f529e3ee83d93d61e91f36eed"
+    },
+    "PS-CHILDES-BG/SIM_cds.conllu": {
+      "bytes": 409794,
+      "sha256": "d91722a4ae9d744f578d064fc768c15630a916a09ec8376334f81d79f349b459"
+    },
+    "PS-CHILDES-BG/SIM_cds.skipped.tsv": {
+      "bytes": 1011,
+      "sha256": "0aeba5b1fe780d2ea77459d2c374b2206982ecf09ccec514faea37c8a3abb5c1"
+    },
+    "PS-CHILDES-BG/SIM_cds.tokens": {
+      "bytes": 27577,
+      "sha256": "94ca346bf2e42bc1070638a601422622e2db6284743a6d67f292046c4b3fd783"
+    },
+    "PS-CHILDES-BG/SIM_cds.txt": {
+      "bytes": 88803,
+      "sha256": "27fb390b36e7211dc08d71ee5e61000e01e04825fcbd7095bfccd6860adc813f"
+    },
+    "PS-CHILDES-BG/TEF_cds.conllu": {
+      "bytes": 205525,
+      "sha256": "1cf5f7d2ca29e27197ecf4429c30028d91c2d9ae5091d7b36de2dcf05d427b24"
+    },
+    "PS-CHILDES-BG/TEF_cds.skipped.tsv": {
+      "bytes": 168,
+      "sha256": "493a787da5e500ea914e64541e5c499d38eb5c09eab065663fdc4f52a36922f5"
+    },
+    "PS-CHILDES-BG/TEF_cds.tokens": {
+      "bytes": 14066,
+      "sha256": "ec7ca714c8614ed13c8d71a796ac73503dca2d5964ad0b29ca33d9eb3551205a"
+    },
+    "PS-CHILDES-BG/TEF_cds.txt": {
+      "bytes": 45987,
+      "sha256": "ddd29ff6bd6807c9366c73010c1775ff8032dcf11f92f103e78bf893b5a7e97e"
+    },
+    "UD-CHILDES-BG_cs_and_cds/ALE_cds.conllu": {
+      "bytes": 211567,
+      "sha256": "d76be48aadd0a0d2d0d941cb71f22c6c5c4b25d4c209b966525ab9e80795a172"
+    },
+    "UD-CHILDES-BG_cs_and_cds/ALE_cs.conllu": {
+      "bytes": 152951,
+      "sha256": "cb99fda21d20aa8d1d69dd07ad05b21f7893c378547302a44def46d154a7f332"
+    },
+    "UD-CHILDES-BG_cs_and_cds/BOG_cds.conllu": {
+      "bytes": 71927,
+      "sha256": "cc562e5abc69e401b8c4c1a9b39771494df84093b31622984137338ba32ea1ec"
+    },
+    "UD-CHILDES-BG_cs_and_cds/BOG_cs.conllu": {
+      "bytes": 35717,
+      "sha256": "d23f9f0fdbc6ade47b6ca2bf32bba06a033a39357a62ca2848292402b36ac5ae"
+    },
+    "UD-CHILDES-BG_cs_and_cds/ELI_cds.conllu": {
+      "bytes": 330654,
+      "sha256": "31c2103409ac9a9d16d70ae54aac440e363e43c8d4fdd4f18bb099567215c499"
+    },
+    "UD-CHILDES-BG_cs_and_cds/ELI_cs.conllu": {
+      "bytes": 28923,
+      "sha256": "35b01ba94b92aed72541d9c45fde09260e8a564243a4267e000bbedd16771364"
+    },
+    "UD-CHILDES-BG_cs_and_cds/SIM_cds.conllu": {
+      "bytes": 426150,
+      "sha256": "3257b4286ef84e61ec9b8acc2987787fd5b0a2d4ebc339f69a1bdaa66cd894db"
+    },
+    "UD-CHILDES-BG_cs_and_cds/SIM_cs.conllu": {
+      "bytes": 448051,
+      "sha256": "c9561120e4b13e5b2f2689c43eac82761df489e12dade6ed57cfff89f3a7e2d3"
+    },
+    "UD-CHILDES-BG_cs_and_cds/TEF_cds.conllu": {
+      "bytes": 207774,
+      "sha256": "051cb6381f1bc907dfb7639d3c39abcc633ab11a6a987f5b319e97cea60e3b93"
+    },
+    "UD-CHILDES-BG_cs_and_cds/TEF_cs.conllu": {
+      "bytes": 116572,
+      "sha256": "b05996a75b4f455eca7820a2c6b3842f7162b1eae2a332065102e05461d2c248"
+    },
+    "dfs/LabLing_stratified_with_manual_with_ids.csv": {
+      "bytes": 1469439,
+      "sha256": "e1f843023afc7b22262922000ca6ed493e3f7e6fff8b1c3f127ba64a420a027b"
+    }
+  }
+}

@@ -58,7 +58,7 @@ source,upos,feats,lemma,stem,prefix,suffix
 рисуваме,VERB,Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin,рисувам,рисува,,ме
 изправим,VERB,Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin,изправя,изправ,,им
 зашумяха,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin,зашумя,зашумя,,ха
-направят,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin,направя,направя,,т
+направят,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin,направя,направ,,ят
 направило,VERB,Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part,направя,направ,,ило
-похарчат,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin,похарча,похарча,,т
-въведат,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin,въведа,въведа,,т
+похарчат,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin,похарча,похарч,,ат
+въведат,VERB,Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin,въведа,въвед,,ат

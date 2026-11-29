@@ -1,20 +1,38 @@
 from __future__ import annotations
 
 import argparse
+from functools import lru_cache
+import importlib
 import importlib.util
 import sys
 from dataclasses import dataclass
 from pathlib import Path
 import re
-from typing import Iterable
-
-import bg_morphtok
-
+from typing import Callable, Iterable
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_DEP_TO_CONST_ROOT = SCRIPT_DIR.parent / "dep-to-const"
+DEFAULT_DEP_TO_CONST_ROOT = SCRIPT_DIR / "third_party" / "dep_to_const"
+DEFAULT_MORPHTOK_MODULE = "bg_morphtok"
+MORPHTOK_MODULE_CHOICES = ("bg_morphtok", "bg_morphtok_verbtypes")
+MORPHTOK_MODULE_ALIASES = {"bg_morphtok_verbtypes": "bg_morphtok"}
 TREE_TOKEN_RE = re.compile(r"\(|\)|[^()\s]+")
+
+
+def load_morphtok_module(module_name: str):
+    resolved_module_name = MORPHTOK_MODULE_ALIASES.get(module_name, module_name)
+    return importlib.import_module(resolved_module_name)
+
+
+bg_morphtok = load_morphtok_module(DEFAULT_MORPHTOK_MODULE)
 MORPHEMIC_NOMINAL_UPOS = bg_morphtok.NOMINAL_POS | {"DET", "PRON"}
+
+
+def configure_morphtok(module_name: str) -> None:
+    global bg_morphtok, MORPHEMIC_NOMINAL_UPOS
+
+    bg_morphtok = load_morphtok_module(module_name)
+    MORPHEMIC_NOMINAL_UPOS = bg_morphtok.NOMINAL_POS | {"DET", "PRON"}
+    missing_feats_pipeline.cache_clear()
 
 
 @dataclass
@@ -73,6 +91,95 @@ def tree_yield(tree: BracketTree | str) -> list[str]:
     for child in tree.children:
         leaves.extend(tree_yield(child))
     return leaves
+
+
+class SurfaceYieldMismatchError(AssertionError):
+    """Raised when a constituency tree changes the sentence's token order."""
+
+
+def is_phrase_projection_label(label: str | None) -> bool:
+    if not label:
+        return False
+    if label in {"SBAR", "VOC", "SQ"}:
+        return True
+    return label.endswith("P")
+
+
+def surface_tree_yield(tree_str: str) -> list[str]:
+    # Some dep-to-const outputs surface root-level sibling trees rather than a
+    # single top-level node, e.g. "(PART Да) (ADPP ...)". Wrap them in a
+    # temporary ROOT so yield validation can still inspect the left-to-right
+    # terminals without forcing a fallback to a different converter.
+    return tree_yield(parse_bracket_tree(f"(ROOT {tree_str})"))
+
+
+def normalize_rootseq_tree(tree: BracketTree) -> BracketTree:
+    normalized_children: list[BracketTree | str] = []
+    for child in tree.children:
+        if not isinstance(child, BracketTree):
+            normalized_children.append(child)
+            continue
+
+        normalized_child = normalize_rootseq_tree(child)
+        if child.label == "ROOTSEQ":
+            normalized_children.extend(normalized_child.children)
+            continue
+        normalized_children.append(normalized_child)
+
+    label = "ROOT" if tree.label == "ROOTSEQ" else tree.label
+    return BracketTree(label, normalized_children)
+
+
+def normalize_rootseq_tree_str(tree_str: str, *, add_root: bool) -> str:
+    wrapped_tree = parse_bracket_tree(f"(ROOT {tree_str})")
+    normalized_tree = normalize_rootseq_tree(wrapped_tree)
+
+    if add_root:
+        return normalized_tree.to_string()
+
+    children_strs: list[str] = []
+    for child in normalized_tree.children:
+        if isinstance(child, BracketTree):
+            children_strs.append(child.to_string())
+        else:
+            children_strs.append(child)
+    return " ".join(children_strs)
+
+
+def assert_surface_yield(tree_str: str, expected_tokens: list[str]) -> None:
+    actual_tokens = surface_tree_yield(tree_str)
+    if actual_tokens != expected_tokens:
+        raise SurfaceYieldMismatchError(
+            f"Yield mismatch: expected {expected_tokens}, got {actual_tokens} "
+            f"for tree {tree_str}"
+        )
+
+
+def wrap_single_token_tree(tree_str: str, token, converter_module) -> str:
+    phrase_label = converter_module.get_pos_nt(token)
+    preterminal_label = converter_module.get_pos_nt(token, preterminal=True)
+
+    tree = parse_bracket_tree(tree_str)
+    if not is_phrase_projection_label(tree.label):
+        return BracketTree(phrase_label, [tree]).to_string()
+
+    if len(tree.children) != 1:
+        return tree.to_string()
+
+    child = tree.children[0]
+    if isinstance(child, str):
+        lexical_tree = BracketTree(preterminal_label, [child])
+        if phrase_label == tree.label:
+            return BracketTree(tree.label, [lexical_tree]).to_string()
+        return BracketTree(tree.label, [BracketTree(phrase_label, [lexical_tree])]).to_string()
+
+    if is_phrase_projection_label(child.label):
+        return tree.to_string()
+
+    if phrase_label == tree.label:
+        return tree.to_string()
+
+    return BracketTree(tree.label, [BracketTree(phrase_label, [child])]).to_string()
 
 
 def is_preterminal(tree: BracketTree) -> bool:
@@ -163,11 +270,24 @@ def nominal_plural_label(upos: str) -> str:
         return "JJS"
     if upos in {"NOUN", "PROPN", "NUM"}:
         return "NNS"
-    return f"{upos}PL"
+    if upos == "PRON":
+        return "PRONS"
+    return f"{upos}S"
 
 
 def is_article_segment(segment: str) -> bool:
     return segment in {normalize_segment(suffix) for suffix in bg_morphtok.ARTICLE_SUFFIXES}
+
+
+def has_reduced_article_segment(
+    analysis: bg_morphtok.TokenAnalysis,
+    segments: list[str],
+) -> bool:
+    return (
+        analysis.upos in {"ADJ", "DET", "PRON"}
+        and len(segments) >= 2
+        and segments[-1] in {normalize_segment(suffix) for suffix in bg_morphtok.REDUCED_ARTICLE_SUFFIXES}
+    )
 
 
 def nominal_plural_suffix_label(
@@ -246,11 +366,15 @@ def build_nominal_tree(
 ) -> BracketTree:
     article_segment = None
     core_segments = list(segments)
+    has_article_suffix = (
+        analysis.feats.get("Definite") == "Def"
+        or has_reduced_article_segment(analysis, core_segments)
+    )
 
     # Definite nominals project a dedicated outer layer with the article as its
     # right-hand child. The inner core may itself be plural or count-marked.
     if (
-        analysis.feats.get("Definite") == "Def"
+        has_article_suffix
         and len(core_segments) >= 2
         and is_article_segment(core_segments[-1])
     ):
@@ -439,21 +563,194 @@ def build_structured_pos_tree(
     exclude_punct: bool,
     add_root: bool,
 ) -> str:
-    tree_str = converter_module.general_converter(
-        converter_module.structured_converter,
-        sentence,
-        converter_module.get_pos_nt,
-        exclude_punct=exclude_punct,
-    )
     kept_tokens = converter_module.sentence_tokens(sentence, exclude_punct)
+    if len(kept_tokens) == 0:
+        raise converter_module.NotContainRootError
+    if converter_module.nonprojective_included(kept_tokens):
+        raise converter_module.NonProjError
+    if converter_module.rootcross_included(kept_tokens):
+        raise converter_module.RootNonProjError
+
+    head_token = converter_module.extract_head(kept_tokens)
+    if head_token is None:
+        raise converter_module.NotContainRootError
+
+    expected_tokens = converter_module.generate_tokens(
+        kept_tokens,
+        exclude_punct=False,
+    ).split()
+    matrix_question = converter_module.sentence_has_question_mark(sentence)
+    default_context = {
+        "matrix_question": matrix_question,
+        "root_id": head_token.id,
+    }
+    fallback_context = {
+        "matrix_question": False,
+        "root_id": head_token.id,
+    }
+
+    candidates: list[tuple[str, Callable[[], str]]] = [
+        (
+            "structured",
+            lambda: converter_module.structured_converter(
+                kept_tokens,
+                head_token,
+                converter_module.get_pos_nt,
+                question_context=default_context,
+            ).rstrip(),
+        )
+    ]
+    if matrix_question:
+        candidates.append(
+            (
+                "structured-no-question-normalization",
+                lambda: converter_module.structured_converter(
+                    kept_tokens,
+                    head_token,
+                    converter_module.get_pos_nt,
+                    question_context=fallback_context,
+                ).rstrip(),
+            )
+        )
+    candidates.extend(
+        [
+            (
+                "right-branching-fallback",
+                lambda: converter_module.general_converter(
+                    converter_module.right_converter,
+                    sentence,
+                    converter_module.get_pos_nt,
+                    exclude_punct=exclude_punct,
+                ),
+            ),
+            (
+                "flat-fallback",
+                lambda: converter_module.general_converter(
+                    converter_module.flat_converter,
+                    sentence,
+                    converter_module.get_pos_nt,
+                    exclude_punct=exclude_punct,
+                ),
+            ),
+        ]
+    )
+
+    tree_str = None
+    first_surface_mismatch: SurfaceYieldMismatchError | None = None
+    first_other_error: Exception | None = None
+    chosen_strategy = None
+    for strategy, builder in candidates:
+        try:
+            candidate_tree = builder()
+            assert_surface_yield(candidate_tree, expected_tokens)
+        except SurfaceYieldMismatchError as exc:
+            if first_surface_mismatch is None:
+                first_surface_mismatch = exc
+            continue
+        except Exception as exc:  # pragma: no cover - defensive fallback capture
+            if first_other_error is None:
+                first_other_error = exc
+            continue
+
+        tree_str = candidate_tree
+        chosen_strategy = strategy
+        break
+
+    if tree_str is None:
+        if first_surface_mismatch is not None:
+            raise first_surface_mismatch
+        if first_other_error is not None:
+            raise first_other_error
+        raise RuntimeError("Could not build a surface-order-preserving constituency tree.")
+
+    if chosen_strategy != "structured":
+        sent_id = getattr(sentence, "id", None) or "unknown"
+        print(
+            "[fallback] "
+            f"{sent_id}: using {chosen_strategy} to preserve dependency token "
+            "order before morpheme splitting",
+            file=sys.stderr,
+        )
+
     if len(kept_tokens) == 1:
-        tree_str = f"({converter_module.get_pos_nt(kept_tokens[0])} {tree_str})"
-    if add_root:
-        tree_str = f"(ROOT {tree_str})"
-    return tree_str
+        tree_str = wrap_single_token_tree(tree_str, kept_tokens[0], converter_module)
+    return normalize_rootseq_tree_str(tree_str, add_root=add_root)
 
 
-def sentence_analyses_from_pyconll(sentence) -> list[bg_morphtok.TokenAnalysis]:
+@lru_cache(maxsize=1)
+def missing_feats_pipeline():
+    # Reuse one pretokenized CLASSLA pipeline for FEATS backfilling.
+    return bg_morphtok.build_pipeline(tokenize_pretokenized=True)
+
+
+def predict_sentence_analyses(surface_tokens: list[str]) -> list[bg_morphtok.TokenAnalysis]:
+    doc = missing_feats_pipeline()(" ".join(surface_tokens))
+    return bg_morphtok.analyses_from_doc(doc)
+
+
+def backfill_empty_feats_from_parser(
+    sentence,
+    analyses: list[bg_morphtok.TokenAnalysis],
+    *,
+    predictor: Callable[[list[str]], list[bg_morphtok.TokenAnalysis]] | None = None,
+) -> list[bg_morphtok.TokenAnalysis]:
+    if not any(not analysis.feats for analysis in analyses):
+        return analyses
+
+    if predictor is None:
+        predictor = predict_sentence_analyses
+
+    predicted = predictor([analysis.text for analysis in analyses])
+    sent_id = getattr(sentence, "id", None) or "unknown"
+    if len(predicted) != len(analyses):
+        print(
+            f"[missing-feats-skip] {sent_id}: parser returned {len(predicted)} "
+            f"tokens for {len(analyses)} CoNLL-U words",
+            file=sys.stderr,
+        )
+        return analyses
+
+    for gold_analysis, predicted_analysis in zip(analyses, predicted):
+        if gold_analysis.text != predicted_analysis.text:
+            print(
+                "[missing-feats-skip] "
+                f"{sent_id}: parser token mismatch {predicted_analysis.text!r} "
+                f"!= {gold_analysis.text!r}",
+                file=sys.stderr,
+            )
+            return analyses
+
+    filled_count = 0
+    merged: list[bg_morphtok.TokenAnalysis] = []
+    for gold_analysis, predicted_analysis in zip(analyses, predicted):
+        if gold_analysis.feats or not predicted_analysis.feats:
+            merged.append(gold_analysis)
+            continue
+        merged.append(
+            bg_morphtok.TokenAnalysis(
+                text=gold_analysis.text,
+                lemma=gold_analysis.lemma,
+                upos=gold_analysis.upos,
+                feats=predicted_analysis.feats,
+            )
+        )
+        filled_count += 1
+
+    if filled_count:
+        print(
+            "[missing-feats] "
+            f"{sent_id}: filled FEATS for {filled_count} token(s) while "
+            "preserving lemma and UPOS",
+            file=sys.stderr,
+        )
+    return merged
+
+
+def sentence_analyses_from_pyconll(
+    sentence,
+    *,
+    missing_feats_predictor: Callable[[list[str]], list[bg_morphtok.TokenAnalysis]] | None = None,
+) -> list[bg_morphtok.TokenAnalysis]:
     def token_feats(token) -> dict[str, str]:
         raw_feats = getattr(token, "feats", None)
         if not raw_feats:
@@ -491,7 +788,11 @@ def sentence_analyses_from_pyconll(sentence) -> list[bg_morphtok.TokenAnalysis]:
                 feats=token_feats(token),
             )
         )
-    return analyses
+    return backfill_empty_feats_from_parser(
+        sentence,
+        analyses,
+        predictor=missing_feats_predictor,
+    )
 
 
 def sentence_to_morphemic_constituency(
@@ -572,24 +873,82 @@ def convert_conllu_files(args) -> None:
 
         parse_path = base_path.with_suffix(".txt")
         tokens_path = Path(str(base_path) + ".tokens")
+        kept_conllu_path = (
+            base_path.with_suffix(".conllu") if args.write_kept_conllu else None
+        )
+        skipped_path = (
+            Path(str(base_path) + ".skipped.tsv") if args.skip_errors else None
+        )
+        converted_count = 0
+        skipped_rows: list[tuple[int, str, str, str]] = []
 
         with parse_path.open("w", encoding="utf-8") as parse_out, tokens_path.open(
             "w", encoding="utf-8"
         ) as token_out:
-            for sentence in corpus:
-                morphemic_tree, morpheme_tokens = sentence_to_morphemic_constituency(
-                    sentence,
-                    converter_module,
-                    stemmer,
-                    lexicon,
-                    exclude_punct=not args.include_punct,
-                    add_root=args.add_root,
-                    base_form=args.base_form,
-                )
-                parse_out.write(morphemic_tree)
-                parse_out.write("\n")
-                token_out.write(morpheme_tokens)
-                token_out.write("\n")
+            kept_out = None
+            if kept_conllu_path is not None:
+                kept_out = kept_conllu_path.open("w", encoding="utf-8")
+            try:
+                for sent_index, sentence in enumerate(corpus, start=1):
+                    try:
+                        constituency_tree, output_tokens = sentence_to_morphemic_constituency(
+                            sentence,
+                            converter_module,
+                            stemmer,
+                            lexicon,
+                            exclude_punct=not args.include_punct,
+                            add_root=args.add_root,
+                            base_form=args.base_form,
+                        )
+                    except Exception as exc:
+                        if not args.skip_errors:
+                            raise
+                        sent_id = getattr(sentence, "id", None) or f"sent_{sent_index}"
+                        error_message = str(exc) or repr(exc)
+                        skipped_rows.append(
+                            (
+                                sent_index,
+                                sent_id,
+                                type(exc).__name__,
+                                error_message,
+                            )
+                        )
+                        print(
+                            f"[skip] {conllu_file.name} sentence {sent_index} "
+                            f"({sent_id}): {type(exc).__name__}: {error_message}",
+                            file=sys.stderr,
+                        )
+                        continue
+
+                    converted_count += 1
+                    parse_out.write(constituency_tree)
+                    parse_out.write("\n")
+                    token_out.write(output_tokens)
+                    token_out.write("\n")
+
+                    if kept_out is not None:
+                        kept_out.write(sentence.conll().rstrip())
+                        kept_out.write("\n\n")
+            finally:
+                if kept_out is not None:
+                    kept_out.close()
+
+        if skipped_path is not None:
+            with skipped_path.open("w", encoding="utf-8") as skipped_out:
+                skipped_out.write("sentence_index\tsent_id\terror_type\terror_message\n")
+                for sent_index, sent_id, error_type, error_message in skipped_rows:
+                    safe_message = error_message.replace("\t", " ").replace("\n", " ")
+                    skipped_out.write(
+                        f"{sent_index}\t{sent_id}\t{error_type}\t{safe_message}\n"
+                    )
+
+        if args.skip_errors:
+            print(
+                f"[done] {conllu_file.name}: converted {converted_count}, "
+                f"skipped {len(skipped_rows)}"
+            )
+        else:
+            print(f"[done] {conllu_file.name}: converted {converted_count}")
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -603,16 +962,25 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--source_path", required=True)
     parser.add_argument("--output_path", required=True)
     parser.add_argument(
+        "--morphtok-module",
+        choices=MORPHTOK_MODULE_CHOICES,
+        default=DEFAULT_MORPHTOK_MODULE,
+        help=(
+            "Tokenizer module used for morphemic segmentation. "
+            "Default: bg_morphtok."
+        ),
+    )
+    parser.add_argument(
         "--dep-to-const-root",
         type=Path,
         default=DEFAULT_DEP_TO_CONST_ROOT,
-        help="Path to the dep-to-const repository root.",
+        help="Path to a dep-to-const checkout. Defaults to the bundled converter.",
     )
     parser.add_argument(
         "--lexicon",
         type=Path,
-        default=bg_morphtok.DEFAULT_LEXICON_PATH,
-        help="Optional CHILDES-derived lexicon for bg_morphtok.",
+        default=None,
+        help="Optional CHILDES-derived lexicon for the selected morpheme tokenizer.",
     )
     parser.add_argument(
         "--bulstem-rules",
@@ -655,11 +1023,30 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         action="store_false",
         help="Do not wrap each sentence in ROOT.",
     )
+    parser.add_argument(
+        "--skip-errors",
+        action="store_true",
+        help=(
+            "Skip sentences that fail dep-to-const or morphemic rewriting and "
+            "continue converting the rest."
+        ),
+    )
+    parser.add_argument(
+        "--write-kept-conllu",
+        action="store_true",
+        help=(
+            "Write the successfully converted sentences to a matching .conllu "
+            "file in the output directory. Useful for aligned viewer generation."
+        ),
+    )
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
+    configure_morphtok(args.morphtok_module)
+    if args.lexicon is None:
+        args.lexicon = bg_morphtok.DEFAULT_LEXICON_PATH
     convert_conllu_files(args)
     return 0
 

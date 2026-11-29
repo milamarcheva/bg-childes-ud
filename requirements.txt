@@ -1,0 +1,7 @@
+# Versions used to check the Bulgarian tokenisation and conversion pipeline.
+# CLASSLA's Bulgarian models are downloaded separately (see README.md).
+# The checked environment used this exact BulStem source checkout.
+bulstem @ git+https://github.com/milamarcheva/bulstem-py.git@b24a182352977b61df7bff2f0998de046bbaa48f
+classla==2.2.1
+nltk==3.9.2
+pyconll==3.2.0

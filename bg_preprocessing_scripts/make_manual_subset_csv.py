@@ -10,6 +10,9 @@ import csv
 import random
 from pathlib import Path
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
+
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(
@@ -17,12 +20,12 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument(
         "--input_csv",
-        default="/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_longitudinal_with_manual.csv",
+        default=str(DFS_DIR / "LabLing_longitudinal_with_manual.csv"),
         help="Input CSV path.",
     )
     p.add_argument(
         "--output_csv",
-        default="/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_stratified_with_manual_with_ids.csv",
+        default=str(DFS_DIR / "LabLing_stratified_with_manual_with_ids.csv"),
         help="Output CSV path.",
     )
     p.add_argument(

@@ -14,6 +14,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+SCRIPT_DIR = Path(__file__).resolve().parent
+DFS_DIR = SCRIPT_DIR.parent / "dfs"
+
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(
@@ -21,7 +24,7 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument(
         "--input-dir",
-        default="/Users/milamarcheva/Desktop/morphemic_tokenisation/data/labling_dfs/LabLing_inception",
+        default=str(DFS_DIR / "LabLing_inception"),
         help="Input directory with sentence files.",
     )
     p.add_argument(
@@ -31,7 +34,7 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument(
         "--parser-script",
-        default="/Users/milamarcheva/Desktop/morphemic_tokenisation/bg_stanza_deps_with_charts.py",
+        default=str(SCRIPT_DIR / "bg_stanza_deps_with_charts.py"),
         help="Path to bg_stanza_deps_with_charts.py.",
     )
     p.add_argument(
